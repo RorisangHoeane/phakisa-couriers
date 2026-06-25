@@ -1,0 +1,25 @@
+{
+  "services": [
+    {
+      "id": "economy",
+      "name": "Economy",
+      "days": "2-3 days",
+      "base": 75,
+      "perKg": 12
+    },
+    {
+      "id": "overnight",
+      "name": "Overnight Express",
+      "days": "next day",
+      "base": 120,
+      "perKg": 18
+    },
+    {
+      "id": "sameday",
+      "name": "Same-day (metro only)",
+      "days": "today",
+      "base": 260,
+      "perKg": 25
+    }
+  ]
+}

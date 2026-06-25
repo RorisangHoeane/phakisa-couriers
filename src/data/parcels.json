@@ -1,0 +1,82 @@
+{
+  "PHK1042AB": {
+    "recipient": "T. Mokoena",
+    "from": "Johannesburg",
+    "to": "Durban",
+    "service": "Overnight Express",
+    "status": "Out for delivery",
+    "eta": "Today before 17:00",
+    "history": [
+      {
+        "time": "Mon 08:12",
+        "place": "Johannesburg Hub",
+        "event": "Parcel collected"
+      },
+      {
+        "time": "Mon 19:40",
+        "place": "Johannesburg Hub",
+        "event": "Departed sorting facility"
+      },
+      {
+        "time": "Tue 04:25",
+        "place": "Durban Hub",
+        "event": "Arrived at destination hub"
+      },
+      {
+        "time": "Tue 07:10",
+        "place": "Durban",
+        "event": "Out for delivery"
+      }
+    ]
+  },
+  "PHK2298CD": {
+    "recipient": "L. Adams",
+    "from": "Cape Town",
+    "to": "Pretoria",
+    "service": "Economy (2-3 days)",
+    "status": "In transit",
+    "eta": "Thu before 17:00",
+    "history": [
+      {
+        "time": "Mon 14:02",
+        "place": "Cape Town Hub",
+        "event": "Parcel collected"
+      },
+      {
+        "time": "Mon 22:15",
+        "place": "Cape Town Hub",
+        "event": "Departed sorting facility"
+      },
+      {
+        "time": "Wed 06:30",
+        "place": "Bloemfontein",
+        "event": "In transit via road"
+      }
+    ]
+  },
+  "PHK3781EF": {
+    "recipient": "S. Naidoo",
+    "from": "Gqeberha",
+    "to": "East London",
+    "service": "Same-day",
+    "status": "Delivered",
+    "eta": "Delivered Mon 15:48",
+    "history": [
+      {
+        "time": "Mon 09:05",
+        "place": "Gqeberha",
+        "event": "Parcel collected"
+      },
+      {
+        "time": "Mon 12:20",
+        "place": "East London",
+        "event": "Out for delivery"
+      },
+      {
+        "time": "Mon 15:48",
+        "place": "East London",
+        "event": "Delivered - signed by S. Naidoo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Tailwind v4 theme tokens. Use them like bg-brand, text-accent, border-brand-dark */
+@theme {
+  --color-brand: #e35205;
+  --color-brand-dark: #9c3704;
+  --color-accent: #1b3a5b;
+}
+
+html { scroll-behavior: smooth; }
